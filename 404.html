@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>404 – Página no encontrada</title>
+  <link rel="stylesheet" href="404estilos.css" />
+</head>
+<body>
+  <!-- Sello visible que indica simulación/ejercicio -->
+  <div class="simulation-badge">D:</div>
+
+  <main class="container" role="main" aria-labelledby="errtitle">
+    <div class="illustration" aria-hidden="true">
+      <!-- icono genérico 404 -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+        <rect width="120" height="120" rx="16" fill="#eef3f6"/>
+        <g transform="translate(12,10)" fill="none">
+          <path d="M46 10h20v60H46z" fill="#0a66c2" opacity=".9"></path>
+          <rect x="0" y="28" width="28" height="10" rx="2" fill="#0a66c2" opacity=".15"></rect>
+          <circle cx="68" cy="44" r="26" fill="#fff" stroke="#e6eef5"></circle>
+          <text x="65" y="49" font-size="22" font-weight="700" fill="#0a66c2" text-anchor="middle" font-family="Segoe UI, Roboto, Arial">404</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="content">
+      <h1 id="errtitle">404 — Página no encontrada</h1>
+      <p class="lead">Lo sentimos — la página que buscas no existe o no está disponible en este sitio.</p>
+
+      <p class="detail">
+        Comprueba la dirección web en la barra del navegador. Si escribiste la dirección manualmente, verifica que no haya errores tipográficos.
+      </p>
+
+      <div class="actions" role="group" aria-label="Acciones">
+        <!-- botón que regresa al inicio -->
+        <button class="btn btn-primary" onclick="window.location.href='index.html'">Volver al inicio</button>
+
+        <!-- enlace que muestra información educativa al pulsarlo -->
+        <a class="btn btn-secondary" href="#" id="moreInfo">¿Por qué esto importa?</a>
+      </div>
+
+      <div class="meta" id="meta">
+        Si llegaste aquí mediante un enlace recibido por correo o mensaje, revísalo cuidadosamente antes de interactuar.
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Al clicar '¿Por qué esto importa?' mostramos un modal/alerta educativa (no engañosa)
+    document.getElementById('moreInfo').addEventListener('click', function(e){
+      e.preventDefault();
+      alert(
+        "Caíste en la trampa:\n\n" +
+        "1) Verifica siempre el dominio en la barra de direcciones antes de ingresar credenciales.\n" +
+        "2) Desconfía de enlaces que parezcan urgentes o que pidan iniciar sesión inmediatamente.\n\n" +
+        "Pulsa 'Volver al inicio' para continuar la demostración."
+      );
+    });
+  </script>
+</body>
+</html>

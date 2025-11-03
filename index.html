@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar sesión</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="nav__base"></div>
+
+  <div class="app__content">
+    <header class="header__logo"><a aria-label="LinkedIn" class="linkedin-logo" href="/"><img src="assets/linkedin-logo-bn.png" alt="LinkedIn logo" width="102" height="26" /> </a>
+
+    </header>
+
+    <section class="header__content">
+      <h1 class="header__content__heading">Iniciar sesión</h1>
+      <p class="header__content__subheading">Mantente al día con tu red profesional</p>
+    </section>
+
+    <form class="login__form" id="loginForm">
+      <div class="form__input--floating">
+        <input type="text" id="email" name="email" required placeholder=" " />
+        <label for="email" class="form__label--floating">Email o teléfono</label>
+      </div>
+
+      <div class="form__input--floating">
+        <input type="password" id="password" name="password" required placeholder=" " />
+        <label for="password" class="form__label--floating">Contraseña</label>
+      </div>
+
+      <div class="login__form_action_container">
+        <button type="button" class="btn__primary--large" onclick="window.location.href='404.html'">Iniciar sesión</button>
+      </div>
+    </form>
+
+    <p>
+      ¿No tienes cuenta?
+      <a href="#">Únete ahora</a>
+    </p>
+  </div>
+  </script>
+</body>
+</html>

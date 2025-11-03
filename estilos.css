@@ -1,0 +1,163 @@
+body {
+	margin: 0;
+	font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto,
+		"Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell,
+		"Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+		"Lucida Grande", Helvetica, Arial, sans-serif;
+	background-color: #f3f2ef;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-height: 100vh;
+}
+
+.nav__base {
+	width: 100%;
+	height: 8px;
+	background-color: #283e4a;
+}
+
+.app__content {
+	text-align: center;
+	padding: 48px 24px;
+	width: 100%;
+	max-width: 400px;
+}
+
+.header__logo {
+	padding: 32px 0 24px 0;
+}
+
+.header__logo svg {
+	width: 84px;
+	height: 21px;
+}
+
+.header__content__heading {
+	font-size: 1.5rem;
+	line-height: 1.3333;
+	font-weight: 600;
+	color: rgba(0, 0, 0, 0.9);
+	margin-bottom: 4px;
+}
+
+.header__content__subheading {
+	line-height: 1.75;
+	color: rgba(0, 0, 0, 0.6);
+	margin-bottom: 24px;
+}
+
+form {
+	margin-bottom: 24px;
+	position: relative;
+}
+
+.form__input--floating {
+	margin-bottom: 16px;
+	position: relative;
+}
+
+.form__input--floating input {
+	padding: 26px 12px 3px;
+	font-size: 1.125rem;
+	width: 100%;
+	box-sizing: border-box;
+	border-radius: 4px;
+	border: 1px solid rgba(0, 0, 0, 0.4);
+	background: #fff;
+	color: rgba(0, 0, 0, 0.9);
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form__input--floating input:focus {
+	border-color: #0a66c2;
+	box-shadow: 0 0 0 2px rgba(10, 102, 194, 0.2);
+	outline: none;
+}
+
+.form__label--floating {
+	position: absolute;
+	top: 0;
+	left: 0;
+	padding: 14px 0 0 12px;
+	font-size: 1.125rem;
+	color: rgba(0, 0, 0, 0.6);
+	pointer-events: none;
+	transition: 0.2s ease all;
+}
+
+.form__input--floating input:focus + .form__label--floating,
+.form__input--floating input:not(:placeholder-shown)
+	+ .form__label--floating {
+	transform: translateY(-10px);
+	font-size: 0.875rem;
+	color: #0a66c2;
+}
+
+.login__form .login__form_action_container {
+	display: flex;
+	flex-direction: column;
+	margin-top: 12px;
+	gap: 12px;
+}
+
+.login__form .login__form_action_container--multiple-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.login__form .login__form_action_container--multiple-actions button {
+	flex: 1;
+	height: 52px;
+	border-radius: 4px;
+	font-family: inherit;
+	font-weight: 600;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+/* ======== BOTÓN DE INICIAR SESIÓN (ESTILO LINKEDIN MODERNO) ======== */
+.btn__primary--large {
+  background-color: #0a66c2;
+  color: #fff;
+  border: none;
+  border-radius: 28px;
+  font-weight: 600;
+  font-size: 1rem;
+  height: 52px;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.05s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn__primary--large:hover {
+  background-color: #004182;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn__primary--large:active {
+  transform: scale(0.98);
+}
+
+.btn__primary--large:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.3);
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+@media screen and (min-width: 770px) {
+	form {
+		max-width: 384px;
+		margin: 0 auto 24px;
+	}
+
+	.login__form .login__form_action_container {
+		flex-direction: row;
+	}
+}
